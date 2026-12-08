@@ -1,32 +1,32 @@
 ## Hi, I'm Yiğit 👋
 
-Computer Engineering student at Ege University, İzmir. I build systems that learn from data: from the database schema and the pipeline that feeds it, to the model that makes the prediction and the API that serves it. I like taking an idea from raw data to a working product.
+Computer Engineering student at Ege University, İzmir. I build full-stack products with AI inside them: LLM features that are safe to run on real data, recommendation with embeddings, and the database and backend underneath.
 
-* 🧠 Focus: AI / machine learning, data science, databases, LLM applications
-* 🔬 Currently: training my own models, building data pipelines and getting into open source
+* 🧠 Focus: LLM applications (RAG, text-to-SQL, embeddings), machine learning, databases, backend
+* 🔬 Currently: building Monetrix and VibeCheck in public and getting into open source
 * 🇹🇷 / 🇬🇧 Turkish & English
 
 ### Projects
 
 **[Monetrix](https://github.com/ygtknglc/monetrix)**
-AI-powered financial intelligence platform for small businesses. Upload a bank statement and our own models take it from there: a custom-trained classifier categorizes every transaction, a time-series forecasting model predicts cash flow for the next 90 days, and an anomaly detector flags unusual spending. You can ask questions in plain language: an LLM agent turns them into SQL, which runs behind a security layer with PostgreSQL row-level security, so it can never touch anyone else's data.
-`Python` `PyTorch` `scikit-learn` `pandas` `LLM APIs` `FastAPI` `PostgreSQL` `React` `Docker`
+Finance dashboard for small businesses. Upload a bank statement, see where the money goes and forecast the next 90 days. Ask questions in plain language: the Claude API writes SQL, which passes a SQL validator and runs under PostgreSQL row-level security, so it can never touch anyone else's data. RAG document search over PDF invoices and contracts with pgvector, with answers that cite their sources. Embeddings are computed locally with fastembed; forecasting and anomaly detection are statistical, and the README says exactly what is AI and what is not. 260 backend tests in CI.
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Claude API` `React` `TypeScript` `Docker` `GitHub Actions`
 
 **[VibeCheck](https://github.com/ygtknglc/vibecheck)**
-Social app for finding something to do and planning it with friends. Behind the swipe screen is our own recommendation model: it learns from every swipe and group vote to rank ideas each user and group will actually like. A scheduling engine finds a time everyone is free and locks in the plan automatically.
-`Python` `Recommender Systems` `TypeScript` `React 19` `Express` `SQLite` `Docker`
+Social app for planning things with friends: swipe through ideas, vote as a group and lock in a time everyone is free. Suggestions are ranked by a multilingual sentence-embedding model (multilingual-e5-small), fine-tuned on Turkish and English activity descriptions and served locally, by semantic similarity to each user's swipe history. Fine-tuning raised Recall@5 on 848 held-out queries from 53.7% to 64.6%.
+`TypeScript` `React 19` `Express` `SQLite` `Transformers.js` `Sentence embeddings` `Docker`
 
 **[DeskMate](https://github.com/ygtknglc/deskmate)**
-Offline macOS study tracker for students: courses, deadlines, a menu-bar study timer, attendance and statistics. A small on-device model analyzes your study sessions to spot patterns and estimate how much time each deadline needs, with no data leaving your Mac. No account needed, in English and Turkish.
-`Swift` `Core ML` `On-device ML` `HTML/CSS/JS` `macOS`
+Offline macOS study tracker for students: courses, deadlines, a menu-bar study timer, attendance and statistics. No account needed, in English and Turkish.
+`Swift` `HTML/CSS/JS` `macOS`
 
 ### Tech
 
-**Languages:** Python · SQL · TypeScript · JavaScript · Swift
-**AI / ML:** PyTorch · scikit-learn · Hugging Face · Core ML · LLM APIs · RAG · prompt engineering
-**Data science:** pandas · NumPy · Jupyter · Matplotlib · time-series forecasting · feature engineering
-**Databases:** PostgreSQL · SQLite · pgvector · query optimization · row-level security · data modeling
-**Backend & infra:** FastAPI · Express · Docker · GitHub Actions
+**Languages:** Python · SQL · TypeScript · JavaScript · Java
+**AI / ML:** PyTorch · TensorFlow · scikit-learn · OpenCV · Hugging Face · LLM APIs · RAG · embeddings · prompt engineering
+**Data:** pandas · NumPy · Matplotlib
+**Databases:** PostgreSQL · SQLite · pgvector · row-level security · data modeling
+**Backend & infra:** FastAPI · Express · Docker · AWS · GitHub Actions
 
 ### Contact
 
