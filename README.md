@@ -3,7 +3,7 @@
 Computer Engineering student at Ege University, İzmir. I build full-stack products with AI inside them: LLM features that are safe to run on real data, recommendation with embeddings, and the database and backend underneath.
 
 * 🧠 Focus: LLM applications (RAG, text-to-SQL, embeddings), machine learning, databases, backend
-* 🔬 Currently: building Monetrix and VibeCheck in public and getting into open source
+* 🔬 Currently: building Monetrix and VibeCheck in public and contributing to open source
 * 🇹🇷 / 🇬🇧 Turkish & English
 
 ### Projects
@@ -19,6 +19,12 @@ Social app for planning things with friends: swipe through ideas, vote as a grou
 **[DeskMate](https://github.com/ygtknglc/deskmate)**
 Offline macOS study tracker for students: courses, deadlines, a menu-bar study timer, attendance and statistics. No account needed, in English and Turkish.
 `Swift` `HTML/CSS/JS` `macOS`
+
+### Open source
+
+**[MTEB](https://github.com/embeddings-benchmark/mteb)** (embedding model benchmark), contributor
+* Checked the data of the Turkish benchmark and reported parsing and labelling errors, which led to fixes in three tasks ([#6265](https://github.com/embeddings-benchmark/mteb/pull/6265))
+* Filled in missing task descriptions ([#6320](https://github.com/embeddings-benchmark/mteb/pull/6320))
 
 ### Tech
 
