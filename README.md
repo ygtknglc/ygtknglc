@@ -23,7 +23,7 @@ Computer Engineering student at Ege University, İzmir. I build full-stack produ
     <td valign="top">
       <h4><a href="https://github.com/ygtknglc/vibecheck">VibeCheck</a></h4>
       <b>Ends the "so, what should we do?" chat.</b><br>
-      Social app for planning things with friends: swipe through ideas, vote as a group and lock in a time everyone is free. Suggestions are ranked by a multilingual sentence-embedding model (multilingual-e5-small), fine-tuned on Turkish and English activity descriptions and served locally, by semantic similarity to each user's swipe history. Fine-tuning raised Recall@5 on 848 held-out queries from 53.7% to 64.6%.<br><br>
+      Social app for planning things with friends: swipe through ideas, vote as a group and lock in a time everyone is free. Suggestions are ranked by a multilingual sentence-embedding model (multilingual-e5-small) running on the app's own server, using semantic similarity to each user's swipe history. I fine-tuned it on Turkish and English activity descriptions: Recall@5 on 848 held-out queries went from 53.7% to 64.6% (63.6% for the 8-bit version the server loads). The fine-tuned weights are not published yet, so a fresh install uses the base model.<br><br>
       <code>TypeScript</code> <code>React 19</code> <code>Express</code> <code>SQLite</code> <code>Transformers.js</code> <code>Sentence embeddings</code> <code>Docker</code>
     </td>
   </tr>
