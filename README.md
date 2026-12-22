@@ -37,9 +37,9 @@ Computer Engineering student at Ege University, İzmir. I build full-stack produ
     </td>
   </tr>
   <tr>
-    <td width="45%" valign="top"><a href="https://github.com/ygtknglc/zero-trust-siem-vault"><img src="assets/zerovault.jpg" alt="Illustration: an edited record breaks the chain and raises an alert"></a></td>
+    <td width="45%" valign="top"><a href="https://github.com/ygtknglc/zero-trust-siem-vault"><img src="assets/zero-trust-siem-vault.jpg" alt="Illustration: an edited record breaks the chain and raises an alert"></a></td>
     <td valign="top">
-      <h4><a href="https://github.com/ygtknglc/zero-trust-siem-vault">ZeroVault</a></h4>
+      <h4><a href="https://github.com/ygtknglc/zero-trust-siem-vault">Zero Trust SIEM Vault</a></h4>
       <b>A digital safe that notices tampering.</b><br>
       Multi-tenant vault for passwords and keys. Secrets are encrypted in the application with AES-256-GCM envelope encryption, so even a database administrator sees only ciphertext. Every access goes into an audit log protected by a SHA-256 hash chain, Ed25519 signatures and external anchoring, and a live monitor raises an alert when the log is altered. 13 simulated attack scenarios and 107 tests.<br><br>
       <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>PL/pgSQL</code> <code>Cryptography</code> <code>Docker</code>
@@ -47,7 +47,7 @@ Computer Engineering student at Ege University, İzmir. I build full-stack produ
   </tr>
 </table>
 
-<sub>App screenshots use sample data. The ZeroVault image is an illustration.</sub>
+<sub>App screenshots use sample data. The Zero Trust SIEM Vault image is an illustration.</sub>
 
 ### Open source
 
